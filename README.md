@@ -74,3 +74,4 @@ TIFF and EXR sequences, added in 4.7.3 and 4.7.2 respectively. Sequences write t
 Topaz Video Enhance AI is a product of Topaz Labs. Windows is a trademark of Microsoft Corporation. Model names and export format names referenced here are the property of their respective owners. Feature availability can differ between minor releases.
 
 <!-- m:9672224cf3 -->
+
